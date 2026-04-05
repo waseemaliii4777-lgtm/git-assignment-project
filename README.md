@@ -1,8 +1,8 @@
 # Git Assignment Project
 
 ## Student Information
- Waseem Ali  
- CC204469  
+ student: Waseem Ali  
+ ID: CC204469  
 
 
 ## About This Project
